@@ -50,14 +50,14 @@ public class VillagerArmourConfigScreen extends Screen {
                 Component.translatable("config.ultimate_villager_armour.open_villager_rendering"),
                 btn -> {
                     ConfigManager.save();
-                    minecraft.setScreen(new VillagerOffsetConfigScreen(this, false));
+                    minecraft.gui.setScreen(new VillagerOffsetConfigScreen(this, false));
                 }).build());
 
         row.addChild(Button.builder(
                 Component.translatable("config.ultimate_villager_armour.open_baby_rendering"),
                 btn -> {
                     ConfigManager.save();
-                    minecraft.setScreen(new VillagerOffsetConfigScreen(this, true));
+                    minecraft.gui.setScreen(new VillagerOffsetConfigScreen(this, true));
                 }).build());
 
         layout.addToContents(grid);
@@ -76,7 +76,7 @@ public class VillagerArmourConfigScreen extends Screen {
                 btn -> {
                     setter.accept(!initial);
                     ConfigManager.save();
-                    minecraft.setScreen(new VillagerArmourConfigScreen(lastScreen));
+                    minecraft.gui.setScreen(new VillagerArmourConfigScreen(lastScreen));
                 }).build();
     }
 
@@ -87,6 +87,6 @@ public class VillagerArmourConfigScreen extends Screen {
 
     @Override
     public void onClose() {
-        minecraft.setScreen(lastScreen);
+        minecraft.gui.setScreen(lastScreen);
     }
 }

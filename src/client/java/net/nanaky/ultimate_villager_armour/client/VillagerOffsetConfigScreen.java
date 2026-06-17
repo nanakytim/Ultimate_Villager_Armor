@@ -260,5 +260,5 @@ public class VillagerOffsetConfigScreen extends Screen {
     public void removed() { ConfigManager.save(); }
 
     @Override
-    public void onClose() { minecraft.setScreen(lastScreen); }
+    public void onClose() { minecraft.gui.setScreen(lastScreen); }
 }
