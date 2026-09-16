@@ -7,7 +7,7 @@
     "authors": ["Nanaky"],
     "contact": {
         "homepage": "https://github.com/nanakytim",
-        "sources": "https://github.com/nanakytim/ultimate_villager_armour"
+        "sources": "https://github.com/nanakytim/ultimate_villager_armor"
     },
     "license": "GPL-3.0",
     "icon": "icon.png",
@@ -24,8 +24,8 @@
         }
     ],
     "depends": {
-        "fabricloader": ">=0.19.0",
-        "minecraft": "~26.2",
+        "fabricloader": ">=0.19.5",
+        "minecraft": "~26.3",
         "java": ">=25",
         "fabric-api": "*"
     },
